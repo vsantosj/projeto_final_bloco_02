@@ -54,3 +54,36 @@ pids
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db3
+*.s3db
+*.sl3
+/database/
+/db/
+*.mdb
+*.accdb
+*.dbf
+
+# MySQL dumps
+*.sql
+mysqldump.*
+
+# PostgreSQL dumps
+*.dump
+*.backup
+
+# MongoDB dumps
+/dump/
+
+# Database migrations (uncomment if you don't want to track them)
+# /src/migrations/
+# /migrations/
+
+# TypeORM generated files
+ormconfig.json
+ormconfig.js
+ormconfig.ts
